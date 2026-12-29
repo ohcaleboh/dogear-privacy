@@ -1,6 +1,6 @@
 # Dogear privacy policy
 
-Effective December 27, 2026
+Effective December 28, 2026
 
 Dogear is an iPhone app for collecting and sharing stories. It is run by Caleb Oh ("we"). Questions or requests: robuspierr3@gmail.com.
 
@@ -28,6 +28,7 @@ If you're asked for your birth month and year, that stays on your phone too.
 | Your comments and likes | To show them under posts |
 | Points: what kind of thing you did (such as finishing a story) and when, but never which story | To run the weekly table |
 | Your daily face-off pick | To count votes and show friends your pick |
+| If you turn on notifications about friends: an address from Apple for your phone, and a short record of each notification (who caused it, about which post, and when) | To send them, and to keep to the daily limit. They are off until you turn them on. |
 | Reports: what was reported, the reason, who sent it, and a copy of what it said | To deal with harmful content |
 | When the app confirmed you are 13 or over | To keep to our age limit. We don't receive your birth date. |
 | Your IP address, app version and iOS version when your phone connects | To keep your sign-in working and the service secure. We don't use it to work out where you are. |
@@ -48,7 +49,7 @@ We use this information only to run Dogear and keep it safe.
 
 **Supabase** hosts our server and database, and stores the information above for us, in the United States. It may use it only to provide that service, and has to protect it at least as well as this policy does.
 
-**Apple** handles sign-in and all purchases under [its own privacy policy](https://www.apple.com/legal/privacy/). We never see your payment details. On newer versions of iOS, Apple may ask you to share your age range. The app uses the answer on your phone and only tells our server that you are 13 or over.
+**Apple** handles sign-in and all purchases under [its own privacy policy](https://www.apple.com/legal/privacy/). We never see your payment details. If you turn on notifications about friends, Apple delivers them. They hold your friend's name and what happened, such as "Sam commented on your pitch", but never what was written. On newer versions of iOS, Apple may ask you to share your age range. The app uses the answer on your phone and only tells our server that you are 13 or over.
 
 **Sites the app looks things up on.** These requests go straight from your phone, with no Dogear account or name attached. As with any website, each site sees your IP address, and its own privacy policy applies.
 
@@ -62,8 +63,9 @@ We may also have to give information to authorities if the law requires it.
 
 ## How long we keep it
 
-- **Profile, friends, posts, likes, comments and blocks:** until you delete them or your account. Removing or blocking a friend also deletes the likes and comments you left on each other's posts.
+- **Profile, friends, posts, likes, comments and blocks:** until you delete them or your account, or 30 days after you remove Dogear from Sign in with Apple (see below). Removing or blocking a friend also deletes the likes and comments you left on each other's posts.
 - **Points and face-off picks:** once they are over 30 days old, points are deleted the next time your app connects, and picks the next time you vote.
+- **Notifications:** your phone's address is deleted when you turn them off, sign out on that phone, or delete your account. If you turn them off without a connection, that happens the next time the app connects. If you sign out without one, it happens once Apple tells us the address no longer works. The record of each notification is deleted after about two days, or as soon as you turn them off.
 - **Invites:** a code works for 7 days. The record that you made it is deleted when you make a new one after that, or when you delete your account.
 - **Posts we take down, and reports:** until the account they are about is deleted. A report can keep a copy of something its writer has since deleted.
 - **Sign-in details, including IP address:** until you sign out or delete your account. Server logs are kept for a short time and then deleted automatically.
@@ -72,13 +74,17 @@ We may also have to give information to authorities if the law requires it.
 
 In Dogear, open You, then Friends, then Delete account. This deletes your profile, posts, comments, likes, friends, points and picks from our server right away. Copies in backups are gone within 7 days. Reports you sent about other people stay, without your name.
 
+Apple asks you to confirm first. We use that once to tell Apple to cancel your sign-in for Dogear, and don't keep it. If Apple can't be told, your account is still deleted and the app says so. You can then remove Dogear yourself: open Settings, tap your name, then Sign in with Apple, choose Dogear and tap Delete.
+
+If you remove Dogear there without deleting your account, the app signs you out the next time you open it. We note the date, and delete your account 30 days later unless you sign in again. Until then your friends still see your profile and posts. To delete it sooner, sign in again and use Delete account, or email us. If you don't open the app after removing Dogear, we can't tell, so email us if you want your account deleted.
+
 Your library stays on your phone. To remove that too, use Erase everything in You, or delete the app.
 
-If you can't get into the app, email robuspierr3@gmail.com and we'll delete the account for you.
+If you can't get into the app, email robuspierr3@gmail.com and we'll delete the account for you. In that case, remove Dogear from Sign in with Apple yourself, as described above.
 
 ## Your choices and rights
 
-You can change your profile, delete posts and comments, make a shared review private, or leave at any time in the app. You can also email us to ask for a copy of your data, or to have it corrected or deleted. We'll answer within 30 days, and we won't treat you differently for asking.
+You can change your profile, delete posts and comments, make a shared review private, turn notifications off, or leave at any time in the app. You can also email us to ask for a copy of your data, or to have it corrected or deleted. We'll answer within 30 days, and we won't treat you differently for asking.
 
 If you live in the UK or the European Economic Area: we use your information to provide the service you signed up for, and for our legitimate interest in keeping it safe. You can object, ask us to limit how we use it, or complain to your local data protection authority.
 
